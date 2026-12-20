@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Jak rozwiązać błąd needs cluster-render x.x.x or newer podczas instalacji Cockpit+."><title>Błąd cluster-render — Cockpit+ PL</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+  <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">C<span>+</span></span><span>Cockpit+ PL <small>centrum pomocy</small></span></a><a class="repo-link" href="index.html">← Strona główna</a></header>
+  <main class="article-layout"><nav class="breadcrumbs"><a href="index.html">Centrum pomocy</a><span> / </span>Problemy z instalacją</nav>
+    <article><p class="eyebrow">PROBLEMY Z INSTALACJĄ</p><h1>Napraw błąd <span class="inline-code">needs cluster-render x.x.x or newer</span></h1><p class="lead">Jeśli MGU Store pokazuje komunikat, że Cockpit+ potrzebuje nowszego <code>cluster-render</code>, a źródło nie udostępnia wymaganej wersji, najpierw usuń starsze lub konfliktujące komponenty.</p>
+      <figure class="screenshot"><img src="assets/renderer-error.jpg" alt="Ekran MGU Store z czerwonym komunikatem: needs cluster-render 2.9.12 or newer, which no source has"><figcaption>Przykład komunikatu o wymaganej wersji cluster-render.</figcaption></figure>
+      <div class="callout"><strong>Co zrobić?</strong><ol><li>W MGU Store odinstaluj <strong>Mapy Na Zegarach</strong>.</li><li>Odinstaluj także <strong>Renderer Zestawu Wskaźników</strong> od twórcy <strong>robertnisipeanu</strong>.</li><li>Wróć do instalacji Cockpit+ i ponów próbę.</li></ol></div>
+      <p>Te aplikacje mogą dostarczać wersję renderera, która koliduje z wymaganiem Cockpit+. Po ich usunięciu MGU Store może ponownie rozwiązać zależności aplikacji.</p>
+      <aside class="note"><span aria-hidden="true">i</span><p>Nie odinstalowuj <code>mgu-store</code> ani <code>mgu-deploy</code>. Jeśli błąd nadal występuje, sprawdź aktywne źródła MGU Store i upewnij się, że nie dostarczają kilku wersji tych samych komponentów.</p></aside>
+      <a class="button" href="instalacja.html">Przejdź do instrukcji instalacji <span aria-hidden="true">→</span></a>
+    </article>
+  </main><footer><span>© Cockpit+ PL • Twórca: <strong>bmw-apps</strong></span><a href="index.html">Wróć do centrum pomocy</a></footer>
+</body></html>
